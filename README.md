@@ -6,7 +6,7 @@
 # bench-automation
 
 [![CI](https://github.com/steitec/bench-automation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/steitec/bench-automation/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/steitec/bench-automation?v=0.4.0)](https://github.com/steitec/bench-automation/releases)
+[![Release](https://img.shields.io/github/v/release/steitec/bench-automation?v=0.4.1)](https://github.com/steitec/bench-automation/releases)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://github.com/steitec/bench-automation/blob/main/pyproject.toml)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/steitec/bench-automation/blob/main/LICENSE)
 
