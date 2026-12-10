@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bench-automation"
-version = "0.4.0"
+version = "0.4.1"
 description = "End-of-line test station for an embedded PC, with simulated SCPI instruments"
 readme = "README.md"
 license = "MIT"

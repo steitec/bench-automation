@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.1 — 2026-12-10
 
 - Allows scpi-sim 0.8 (`scpi-sim>=0.7,<0.9`); 0.8.0 only adds instrument profiles.
 
