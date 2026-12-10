@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Allows scpi-sim 0.8 (`scpi-sim>=0.7,<0.9`); 0.8.0 only adds instrument profiles.
+
 ## 0.4.0 — 2026-11-26
 
 - Every run also writes a printable test protocol, `protocol.html`, made with
